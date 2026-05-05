@@ -8,7 +8,8 @@ export const connectDB = async ()=>{
         await mongoose.connect(`${process.env.MONGODB_URI}/chat-app`)
     }
     catch(error){
-        console.log(error);
+    console.error("DB Connection Failed:", error);
+    process.exit(1);
     }
     
 } 

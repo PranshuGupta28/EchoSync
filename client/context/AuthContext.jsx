@@ -1,5 +1,6 @@
 import { createContext, useEffect, useState } from "react";
 import axios from 'axios'
+// Axios default header allows us to globally attach headers, such as authentication tokens, to all outgoing HTTP requests. In my project, I used axios.defaults.headers.common to attach the JWT token after login so that protected routes can be accessed without manually adding the token to every request.
 import toast from "react-hot-toast";
 import { connect, io } from "socket.io-client";
 

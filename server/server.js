@@ -42,6 +42,7 @@ io.on("connection" , (socket)=>{
 app.use(express.json({limit: "4mb"})); //upload the images upto 4mb
 app.use(cors()); //it allows all the urls to connect with backend
 
+//routes
 app.use("/api/status", (req,res)=>res.send("Server is live"));
 app.use("/api/user", userRouter);
 app.use("/api/messages", messageRouter);
